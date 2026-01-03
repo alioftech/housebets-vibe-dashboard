@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roobert", var(--font-geist-sans), sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --font-roobert: "Roobert", sans-serif;
+
+  --color-bg-primary: #051011;
+  /* Deep Dark Teal */
+  --color-bg-secondary: #0A1F21;
+  /* Slightly lighter teal */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A0AEC0;
+  --color-accent-primary: #66F9F0;
+  /* Bright Cyan */
+  --color-accent-secondary: #F4C430;
+  /* Gold */
+  --color-border-color: #1A2E30;
+  --color-success: #10B981;
+  --color-error: #EF4444;
+}
+
+:root {
+  --bg-primary: #051011;
+  --bg-secondary: #0A1F21;
+  --text-primary: #FFFFFF;
+  --text-secondary: #A0AEC0;
+  --accent-primary: #66F9F0;
+  --accent-secondary: #F4C430;
+  --success: #10B981;
+  --error: #EF4444;
+  --border-color: #1A2E30;
+}
+
+html {
+  --font-geist-sans: var(--font-geist-sans, ui-sans-serif, system-ui, sans-serif);
+  --font-geist-mono: var(--font-geist-mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-geist-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--accent-secondary);
+  /* Gold headers for luxury */
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--accent-primary);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* ... rest of globals.css ... */
